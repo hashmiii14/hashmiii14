@@ -1,5 +1,4 @@
-# Hi👋
-  I'm Muhammad Hashmi
+# Hi👋 I'm Muhammad Hashmi
 **Full Stack Developer | Software Engineer | Student**
 
 <p align="left">
